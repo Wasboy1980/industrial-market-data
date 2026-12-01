@@ -346,5 +346,17 @@
     "project": "2026年螯合后飞灰运输处置服务",
     "sourceTitle": "中国政府采购网单一来源公示（预算173.6万元÷3100吨）",
     "sourceURL": "https://www.ccgp.gov.cn/cggg/dfgg/dylygg/202608/t20260817_27143667.htm"
+  },
+  {
+    "category": "landfill",
+    "province": "江苏省",
+    "city": "南通市海门区",
+    "date": "2025-08-15",
+    "price": 880.0,
+    "priceKind": "中标价",
+    "process": "稳定化飞灰外运填埋，采购量约18000吨",
+    "project": "南通市海门区城市管理局采购2025年度飞灰处置服务项目",
+    "sourceTitle": "江苏省公共资源交易网中标公告（JSZC-320614-JZCG-G2025-0117，采购包1）",
+    "sourceURL": "https://jsggzy.jszwfw.gov.cn/jyxx/003004/003004006/20250815/57746ff000bd46cfab728c3ef0607adb.html"
   }
 ]
