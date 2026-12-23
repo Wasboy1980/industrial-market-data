@@ -358,5 +358,97 @@
     "project": "南通市海门区城市管理局采购2025年度飞灰处置服务项目",
     "sourceTitle": "江苏省公共资源交易网中标公告（JSZC-320614-JZCG-G2025-0117，采购包1）",
     "sourceURL": "https://jsggzy.jszwfw.gov.cn/jyxx/003004/003004006/20250815/57746ff000bd46cfab728c3ef0607adb.html"
+  },
+  {
+    "category": "landfill",
+    "province": "广西壮族自治区",
+    "city": "来宾市",
+    "date": "2026-12-22",
+    "price": 72.36,
+    "priceKind": "中标测算价（第一中标人）",
+    "process": "飞灰转运及填埋场运维服务；2027年度，非新建工程或焚烧服务费",
+    "project": "固废事业群2027年度飞灰填埋场运维服务采购（0692-2620Z4047906，标段4）",
+    "sourceTitle": "广东省机电设备招标中心中标结果公告；标段4第一中标人906092元÷12522吨=72.360000元/吨，吨数见同编号招标公告",
+    "sourceURL": "https://www.gdebidding.com/zbjggg/216696.jhtml",
+    "projectNumber": "0692-2620Z4047906",
+    "purchaser": "广东瀚远供应链有限公司",
+    "agency": "广东省机电设备招标中心有限公司",
+    "quantityTonnes": 12522,
+    "awardAmount": 906091.92,
+    "formula": "906092元÷12522吨=72.360000元/吨",
+    "serviceYear": 2027,
+    "additionalSources": [
+      "https://www.gdebidding.com/zbxxgg/213812.jhtml"
+    ],
+    "notes": "按公告日期归入2026年；中兰环保科技股份有限公司为第一中标人。招标暂定量与第一中标金额折算，仅作项目综合运维报价样本。公告另列第二中标人金额1.07689e+06元，未披露分配量；两份同日同名结果公告重复，本项目只计一次。非最终结算单价，未推定税费、螯合药剂或填埋库容费。"
+  },
+  {
+    "category": "landfill",
+    "province": "贵州省",
+    "city": "黎平县",
+    "date": "2026-12-22",
+    "price": 60.301507537688444,
+    "priceKind": "中标测算价（第一中标人）",
+    "process": "飞灰转运及填埋场运维服务；2027年度，非新建工程或焚烧服务费",
+    "project": "固废事业群2027年度飞灰填埋场运维服务采购（0692-2620Z4047906，标段5）",
+    "sourceTitle": "广东省机电设备招标中心中标结果公告；标段5第一中标人1.2e+06元÷19900吨=60.301508元/吨，吨数见同编号招标公告",
+    "sourceURL": "https://www.gdebidding.com/zbjggg/216696.jhtml",
+    "projectNumber": "0692-2620Z4047906",
+    "purchaser": "广东瀚远供应链有限公司",
+    "agency": "广东省机电设备招标中心有限公司",
+    "quantityTonnes": 19900,
+    "awardAmount": 1200000,
+    "formula": "1.2e+06元÷19900吨=60.301508元/吨",
+    "serviceYear": 2027,
+    "additionalSources": [
+      "https://www.gdebidding.com/zbxxgg/213812.jhtml"
+    ],
+    "notes": "按公告日期归入2026年；重庆绿能市政工程有限公司为第一中标人。招标暂定量与第一中标金额折算，仅作项目综合运维报价样本。公告另列第二中标人金额1.39e+06元，未披露分配量；两份同日同名结果公告重复，本项目只计一次。非最终结算单价，未推定税费、螯合药剂或填埋库容费。"
+  },
+  {
+    "category": "landfill",
+    "province": "江苏省",
+    "city": "泰州市",
+    "date": "2026-12-22",
+    "price": 56.42,
+    "priceKind": "中标测算价（第一中标人）",
+    "process": "飞灰转运及填埋场运维服务；2027年度，非新建工程或焚烧服务费",
+    "project": "固废事业群2027年度飞灰填埋场运维服务采购（0692-2620Z4047906，标段7）",
+    "sourceTitle": "广东省机电设备招标中心中标结果公告；标段7第一中标人987350元÷17500吨=56.420000元/吨，吨数见同编号招标公告",
+    "sourceURL": "https://www.gdebidding.com/zbjggg/216696.jhtml",
+    "projectNumber": "0692-2620Z4047906",
+    "purchaser": "广东瀚远供应链有限公司",
+    "agency": "广东省机电设备招标中心有限公司",
+    "quantityTonnes": 17500,
+    "awardAmount": 987350,
+    "formula": "987350元÷17500吨=56.420000元/吨",
+    "serviceYear": 2027,
+    "additionalSources": [
+      "https://www.gdebidding.com/zbxxgg/213812.jhtml"
+    ],
+    "notes": "按公告日期归入2026年；中兰环保科技股份有限公司为第一中标人。招标暂定量与第一中标金额折算，仅作项目综合运维报价样本。公告另列第二中标人金额1.575e+06元，未披露分配量；两份同日同名结果公告重复，本项目只计一次。非最终结算单价，未推定税费、螯合药剂或填埋库容费。"
+  },
+  {
+    "category": "landfill",
+    "province": "河北省",
+    "city": "保定市满城区",
+    "date": "2026-12-22",
+    "price": 68.0,
+    "priceKind": "中标测算价（第一中标人）",
+    "process": "飞灰转运及填埋场运维服务；2027年度，非新建工程或焚烧服务费",
+    "project": "固废事业群2027年度飞灰填埋场运维服务采购（0692-2620Z4047906，标段8）",
+    "sourceTitle": "广东省机电设备招标中心中标结果公告；标段8第一中标人1.3124e+06元÷19300吨=68.000000元/吨，吨数见同编号招标公告",
+    "sourceURL": "https://www.gdebidding.com/zbjggg/216696.jhtml",
+    "projectNumber": "0692-2620Z4047906",
+    "purchaser": "广东瀚远供应链有限公司",
+    "agency": "广东省机电设备招标中心有限公司",
+    "quantityTonnes": 19300,
+    "awardAmount": 1312400,
+    "formula": "1.3124e+06元÷19300吨=68.000000元/吨",
+    "serviceYear": 2027,
+    "additionalSources": [
+      "https://www.gdebidding.com/zbxxgg/213812.jhtml"
+    ],
+    "notes": "按公告日期归入2026年；深圳市泰美瑞环保科技有限公司为第一中标人。招标暂定量与第一中标金额折算，仅作项目综合运维报价样本。公告另列第二中标人金额1.51235e+06元，未披露分配量；两份同日同名结果公告重复，本项目只计一次。非最终结算单价，未推定税费、螯合药剂或填埋库容费。"
   }
 ]

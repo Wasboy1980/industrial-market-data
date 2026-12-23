@@ -29,6 +29,7 @@ OFFICIAL_HOSTS = {
     "bulletin.cebpubservice.com",
     "ctbpsp.com",
     "ggzyfw.beijing.gov.cn",
+    "www.gdebidding.com",
 }
 
 BLOCKED_SOURCE_WORDS = ("新闻", "报道", "媒体", "转载", "公众号")
