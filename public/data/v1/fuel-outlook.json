@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T10:30:00+08:00",
+  "updatedAt": "2026-12-25T09:00:22+08:00",
   "region": "江苏",
   "windows": [
-    {"date":"2026-12-24","source":"https://cx.sinopecsales.com/yjkqiantai/core/toCalendar","evidence":"https://cx.sinopecsales.com/yjkqiantai/oilImages/202612.png","delta92":null,"delta95":null}
+    {
+      "date": "2026-12-24",
+      "source": "https://cx.sinopecsales.com/yjkqiantai/core/toCalendar",
+      "evidence": "https://fzggw.jiangsu.gov.cn/art/2026/12/24/art_284_11879226.html",
+      "delta92": -0.22,
+      "delta95": -0.23,
+      "price92": 7.77,
+      "price95": 8.26,
+      "previousPrice92": 7.99,
+      "previousPrice95": 8.49,
+      "previousEvidence": "https://fzggw.jiangsu.gov.cn/art/2026/11/26/art_284_11865992.html",
+      "calculationBasis": "两期江苏官方最高零售价格表的元/升价格直接相减；未按元/吨换算",
+      "status": "official"
+    }
   ]
 }
