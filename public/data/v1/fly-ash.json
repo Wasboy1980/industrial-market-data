@@ -450,5 +450,51 @@
       "https://www.gdebidding.com/zbxxgg/213812.jhtml"
     ],
     "notes": "按公告日期归入2026年；深圳市泰美瑞环保科技有限公司为第一中标人。招标暂定量与第一中标金额折算，仅作项目综合运维报价样本。公告另列第二中标人金额1512348元，未披露分配量；两份同日同名结果公告重复，本项目只计一次。非最终结算单价，未推定税费、螯合药剂或填埋库容费。"
+  },
+  {
+    "category": "landfill",
+    "province": "河南省",
+    "city": "长垣市",
+    "date": "2026-12-17",
+    "price": 385,
+    "priceKind": "合同单价",
+    "process": "螯合物按填埋污染控制标准处置，合同不含运输。",
+    "project": "长垣市2026年生活垃圾填埋处理场、焚烧厂暂存飞灰螯合物规范处置项目",
+    "sourceTitle": "长垣市城市管理局合同公告及盖章附件第7页价格确认单",
+    "sourceURL": "https://zfcg.henan.gov.cn/changyuan/content?bz=1&channelCode=D890301&infoId=2062525",
+    "projectNumber": "长财招标采购-2026-75",
+    "purchaser": "长垣市城市管理局",
+    "agency": "河南晨煜建设工程管理有限公司",
+    "supplier": "新乡市豫辉环境治理有限公司",
+    "contractDate": "2026-12-11",
+    "quantityTonnes": 16000,
+    "additionalSources": [
+      "https://changyuan.zfcg.henan.gov.cn/cmsweb35rc67w/changyuan/rootfiles/2026/12/17/bb2b7ffc25ae45748f8afb26aa3a315c.pdf",
+      "https://changyuan.zfcg.henan.gov.cn/cmsweb35rc67w/changyuan/rootfiles/2026/11/18/fe793ea2cc2f48ecae41aa7f247056cb.pdf"
+    ],
+    "notes": "预计数量，以过磅实际数量结算。装车、运输由焚烧发电企业负责，乙方负责卸车。"
+  },
+  {
+    "category": "landfill",
+    "province": "山东省",
+    "city": "鱼台县",
+    "date": "2026-12-17",
+    "price": 473,
+    "priceKind": "中标测算价",
+    "process": "焚烧飞灰厂内螯合稳定化、养护后按填埋入场要求外运处置，费用含税、运费。",
+    "project": "2026年鱼台县飞灰外运处置项目",
+    "sourceTitle": "鱼台县公共资源交易网成交结果（中标额1,939,300元÷预计年产量4,100吨）",
+    "sourceURL": "https://jnsggzy.cn/YuTai/Posts/Detail?id=3a25956c-7e94-d4ac-c80f-dce0680f1875",
+    "projectNumber": "SDGP370827000202602000049（YTCG-2026-050）",
+    "purchaser": "鱼台县综合行政执法局",
+    "agency": "济宁昌润工程咨询有限公司",
+    "supplier": "菏泽水投森烽再生资源有限公司",
+    "quantityTonnes": 4100,
+    "awardAmount": 1939300,
+    "formula": "1939300元÷4100吨=473元/吨",
+    "additionalSources": [
+      "https://www.jnsggzy.cn/YuTai/Posts/Detail?id=3a252a67-0061-8a8c-43ac-962bfa77e6e7"
+    ],
+    "notes": "按公告预计年产量折算，成交公告未列结算单价，未按灰水比例另行换算。"
   }
 ]
